@@ -1,0 +1,9 @@
+{
+  "comment": "The same swap, settled on both sides: the unlock passes.",
+  "ops": [
+    {"op": "swap", "in": "0x0000000000000000000000000000000000000000", "amount_in": 1000000000000000000,
+     "out": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913", "amount_out": 2400000000},
+    {"op": "settle", "currency": "0x0000000000000000000000000000000000000000", "amount": 1000000000000000000},
+    {"op": "take", "currency": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913", "amount": 2400000000}
+  ]
+}
