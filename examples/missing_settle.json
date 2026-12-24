@@ -1,0 +1,7 @@
+{
+  "comment": "A swap where the caller forgets to settle the input token: the unlock reverts.",
+  "ops": [
+    {"op": "swap", "in": "0x0000000000000000000000000000000000000000", "amount_in": 1000000000000000000,
+     "out": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913", "amount_out": 2400000000}
+  ]
+}
